@@ -28,7 +28,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/FlAHv8zQr8zr894U6">
+  <a href="https://share.google/RiBMs3jdJOHl0dtrs">
     <img src="https://img.shields.io/badge/⬇️%20DOWNLOAD%20CURSOR%20AI%20KIT-00796B?style=for-the-badge&logo=google&labelColor=263238&color=26A69A" alt="Download Cursor AI Kit" />
   </a>
 </div>
@@ -309,7 +309,7 @@ Yes — via Settings Sync with GitHub or a built-in account.
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/FlAHv8zQr8zr894U6">
+  <a href="https://share.google/RiBMs3jdJOHl0dtrs">
     <img src="https://img.shields.io/badge/⬇️%20GET%20CURSOR%20AI%20KIT-00796B?style=for-the-badge&logo=google&labelColor=263238&color=26A69A" alt="Get Cursor AI Kit" />
   </a>
 </div>
@@ -330,7 +330,7 @@ Yes — via Settings Sync with GitHub or a built-in account.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/FlAHv8zQr8zr894U6">
+  <a href="https://share.google/RiBMs3jdJOHl0dtrs">
     <img src="https://img.shields.io/badge/⬇️%20START%20FREE%20DOWNLOAD-00796B?style=for-the-badge&logo=google&labelColor=263238&color=26A69A" alt="Start Free Download" />
   </a>
 </div>
